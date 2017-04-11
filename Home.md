@@ -1,1 +1,1 @@
-* ZeroMemory
+* [ZeroMemory](https://github.com/motonobu-t/knowledge/wiki/ZeroMemory)
