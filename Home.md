@@ -3,4 +3,4 @@
      * [ZeroMemory](https://github.com/motonobu-t/knowledge/wiki/ZeroMemory)
 
 99. 雑多メモ
-     *StateMachine Generator
+     * StateMachine Generator
