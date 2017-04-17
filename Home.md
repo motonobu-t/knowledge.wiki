@@ -2,5 +2,9 @@
      * [ポインタまとめ](https://github.com/motonobu-t/knowledge/wiki/%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BF%E3%81%BE%E3%81%A8%E3%82%81)
      * [スコープ演算子<::>](https://github.com/motonobu-t/knowledge/wiki/%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97%E6%BC%94%E7%AE%97%E5%AD%90-::-)
      * [ZeroMemory](https://github.com/motonobu-t/knowledge/wiki/ZeroMemory)
+  
+2. 画像処理
+     * [コントラスト](http://www.hamanoweb.com/blog/?p=2820)  
+        <u>あとでまとめなおす</u>
 
 99. [雑多メモ](https://github.com/motonobu-t/knowledge/wiki/%E9%9B%91%E5%A4%9A%E3%83%A1%E3%83%A2)
