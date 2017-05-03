@@ -9,7 +9,7 @@
      * [HSV色空間](https://github.com/motonobu-t/knowledge/wiki/HSV%E8%89%B2%E7%A9%BA%E9%96%93)  
         <u>あとでまとめなおす</u>
 
-3. 関数電卓 
+3. [科学計算](https://github.com/motonobu-t/knowledge/wiki/%E7%A7%91%E5%AD%A6%E8%A8%88%E7%AE%97)
 
 
 99. [雑多メモ](https://github.com/motonobu-t/knowledge/wiki/%E9%9B%91%E5%A4%9A%E3%83%A1%E3%83%A2)
