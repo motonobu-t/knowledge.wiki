@@ -15,3 +15,4 @@
 
 
 99. [雑多メモ](https://github.com/motonobu-t/knowledge/wiki/%E9%9B%91%E5%A4%9A%E3%83%A1%E3%83%A2)
+5. [マウス設定]
